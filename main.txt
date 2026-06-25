@@ -1,8 +1,9 @@
-%systemroot%\system32\shell32.dll
-%systemroot%\system32\imageres.dll
-%systemroot%\system32\pifmgr.dll
-%systemroot%\system32\ddores.dll
-%systemroot%\system32\moricons.dll
-9043887091
-1842976958
+use the system root in to changing a image icon in windows systems
+%systemroot%\system32\shell32.dll main
+%systemroot%\system32\imageres.dll modern
+%systemroot%\system32\pifmgr.dll us
+%systemroot%\system32\ddores.dll old
+%systemroot%\system32\moricons.dll ms dos
+9043887091 bmbx
+1842976958 replication
 1837879082
